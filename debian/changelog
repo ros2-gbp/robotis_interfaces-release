@@ -1,0 +1,36 @@
+ros-rolling-robotis-interfaces (1.3.1-1resolute) resolute; urgency=high
+
+  * Modified tactile sensor custom message to support variable-length tactile pressure arrays.
+  * Contributors: Hyunwoo Nam
+
+ -- "Pyo" <pyo@robotis.com>  Tue, 01 Dec 2026 00:00:00 -0000
+
+ros-rolling-robotis-interfaces (1.3.0-1resolute) resolute; urgency=high
+
+  * Add cyclo_teleoperation custom message and service interfaces.
+  * Contributors: Yeonguk Kim
+
+ -- "Pyo" <pyo@robotis.com>  Thu, 17 Sep 2026 00:00:00 -0000
+
+ros-rolling-robotis-interfaces (1.2.0-1resolute) resolute; urgency=high
+
+  * Add cuMotion object attachment message and service interfaces.
+  * Contributors: Yeonguk Kim
+
+ -- "Pyo" <pyo@robotis.com>  Thu, 17 Sep 2026 00:00:00 -0000
+
+ros-rolling-robotis-interfaces (1.1.0-1resolute) resolute; urgency=high
+
+  * Added custom message for tactile sensor
+  * Contributors: Howon Kim
+
+ -- "Pyo" <pyo@robotis.com>  Tue, 07 Apr 2026 00:00:00 -0000
+
+ros-rolling-robotis-interfaces (1.0.0-1resolute) resolute; urgency=high
+
+  * First release of robotis_interfaces package
+  * Contributors: Yeonguk Kim
+
+ -- "Pyo" <pyo@robotis.com>  Thu, 12 Mar 2026 00:00:00 -0000
+
+
